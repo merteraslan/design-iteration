@@ -24,9 +24,23 @@ Project paths are relative to your project root. `~` means your user home folder
 
 Ask for an outcome and name the workflow that matters. For example, “Improve the dashboard so I can see which orders need attention on my phone.” A minor spacing fix can end with one image pair. A larger redesign can include a review of distinct perspectives, verified fixes, and one marked comparison for each meaningful round.
 
-The host can choose the skill when the request matches its description. To require visual evidence even when the skill is skipped, add this instruction to your agent's user-level or project-level rules file.
+The host can choose the skill when the request matches its description.
 
-> For every design deliverable, share visual evidence in the handoff, even when no design review is requested or no design skill is used. For changes to an existing design, capture the baseline before editing and show a labeled before-and-after comparison under comparable conditions when possible. For new work or when the baseline is unavailable, show the actual rendered result, export, preview, or recording. If visual capture is blocked, state what was verified and share the best available artifact.
+### Visual evidence in design handoffs
+
+**Built into the skill.** Whenever `design-iteration` runs, it includes visual evidence in the handoff, even for routine changes without a formal review. Installing the skill is sufficient for this behavior.
+
+**Optional rule for every design task.** To also require visual evidence on tasks where the skill is skipped, copy this rule into your user-level or project-level `AGENTS.md`, or your agent's equivalent instructions file.
+
+```text
+For every design deliverable, share visual evidence in the handoff, even when
+no design review is requested or no design skill is used. For changes to an
+existing design, capture the baseline before editing and show a labeled
+before-and-after comparison under comparable conditions when possible. For new
+work or when the baseline is unavailable, show the actual rendered result,
+export, preview, or recording. If visual capture is blocked, state what was
+verified and share the best available artifact.
+```
 
 ## License
 
