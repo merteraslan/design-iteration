@@ -1,0 +1,14 @@
+{
+  "name": "@merteraslan/design-iteration",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Install the Design Iteration review board for your coding agent",
+  "license": "MIT",
+  "bin": {
+    "design-iteration": "scripts/install.mjs"
+  },
+  "files": ["scripts/install.mjs", "skills/design-iteration"],
+  "engines": {
+    "node": ">=22"
+  }
+}

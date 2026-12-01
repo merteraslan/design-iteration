@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "name": "hallmark",
+      "repository": "https://github.com/Nutlope/hallmark.git",
+      "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "directory": "skills/hallmark",
+      "notices": []
+    },
+    {
+      "name": "impeccable",
+      "repository": "https://github.com/pbakaus/impeccable.git",
+      "commit": "f203ac0b2912b3ae147bc1a6a2c82ddb940d2e3e",
+      "directories": {
+        "codex": ".agents/skills/impeccable",
+        "claude-code": ".claude/skills/impeccable",
+        "antigravity": ".agent/skills/impeccable"
+      },
+      "notices": ["LICENSE", "NOTICE.md"]
+    },
+    {
+      "name": "design-taste-frontend",
+      "repository": "https://github.com/Leonxlnx/taste-skill.git",
+      "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "directory": "skills/taste-skill",
+      "notices": ["LICENSE"]
+    }
+  ]
+}
